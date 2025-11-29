@@ -1,5 +1,7 @@
 # USBArmyKnife — Grouped Firmware Commands & Keyboard Reference (with syntax examples)
 
+*AI was used to make this based on the documentation and script examples. Be aware that there may be inaccurate information* 
+
 > Each function below includes a safe, **placeholder** syntax example showing how the token is written. Where a command can be used for intrusive operations (agent deploy, Wi-Fi attacks, mic streaming, packet capture, etc.) the example uses generic placeholders and an explicit safety note.  
 > Do **not** run commented/placeholder commands on untrusted systems — use only in authorized lab environments.
 
